@@ -25,7 +25,7 @@ short_description: >
   A clean everyday tee built for weekend projects,
   honey-do lists, and getting the job done.
 
-description: >
+description: |
   The Weekend Warrior Tee is designed for the person
   who somehow turns every Saturday into a home improvement mission.
   

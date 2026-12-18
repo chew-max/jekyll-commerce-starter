@@ -3321,3 +3321,34 @@ body.cart-open {
     margin-bottom: 16px;
   }
 }
+
+/* Product Description Markdown */
+
+.product-description {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.product-description p {
+  margin: 0 0 16px;
+}
+
+.product-description h2,
+.product-description h3 {
+  font-weight: 700;
+  margin: 24px 0 12px;
+}
+
+.product-description ul {
+  list-style: disc;
+  padding-left: 22px;
+  margin: 12px 0 20px;
+}
+
+.product-description li {
+  margin-bottom: 8px;
+}
+
+.product-description strong {
+  font-weight: 700;
+}

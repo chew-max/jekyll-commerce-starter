@@ -224,9 +224,9 @@ layout: default
 
             <h2>Details</h2>
 
-            <p>
-              {{ page.description }}
-            </p>
+            <div class="product-description">
+              {{ page.description | markdownify }}
+            </div>
 
           </div>
 

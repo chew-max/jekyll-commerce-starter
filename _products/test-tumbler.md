@@ -22,7 +22,7 @@ images:
 short_description: >
   Temporary fixture used to validate reusable product options.
 
-description: >
+description: |
   This product exists only to prove that the storefront can support
   products with option structures other than color and size.
   
